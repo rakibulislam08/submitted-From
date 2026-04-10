@@ -1,6 +1,6 @@
 import React from 'react';
 
-const ProductForm = () => {
+const ProductForm = ({handleAddProduct}) => {
 
     const handleProductForm = e => {
         e.preventDefault();
@@ -14,7 +14,7 @@ const ProductForm = () => {
             price,
             quantity    
         }
-        console.log(newProduct);
+        handleAddProduct(newProduct) ; 
         
 
     }

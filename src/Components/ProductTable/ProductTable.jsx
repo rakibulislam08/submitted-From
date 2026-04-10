@@ -1,9 +1,9 @@
 import React from 'react';
 
-const ProductTable = () => {
+const ProductTable = ({products}) => {
     return (
         <div>
-            
+            <p>products : {products.length}</p>
         </div>
     );
 };
